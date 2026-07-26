@@ -91,7 +91,7 @@ function AnswerDisplay({ answer, isRevealed, isRouletteSpinning }: {
     >
       <div className={`absolute inset-3 sm:inset-4 rounded-full border-2 sm:border-3 flex items-center justify-center p-4 sm:p-6 ${innerClass}`}>
         {isRevealed && answer ? (
-          <p className="answer-fade-in text-[#162544] text-center font-serif font-bold leading-snug hyphens-auto overflow-hidden line-clamp-4" style={{ fontSize: '1.9rem', textShadow: '0 0 10px rgba(212,175,55,0.5)' }}>
+          <p className="answer-fade-in text-[#162544] text-center font-serif font-bold leading-snug hyphens-auto overflow-hidden line-clamp-4" style={{ fontSize: '1.5rem', textShadow: '0 0 10px rgba(212,175,55,0.5)' }}>
             {answer}
           </p>
         ) : (
@@ -256,7 +256,7 @@ export default function App() {
               >
                 <div className="absolute inset-3 sm:inset-4 rounded-full bg-gradient-to-br from-[#1e3a5f] to-[#0d1e36] border-2 sm:border-3 border-[#8b6914] flex items-center justify-center p-4 sm:p-6">
                   {currentQuestion ? (
-                    <p className="text-[#f5f0dc] text-sm sm:text-base md:text-lg font-serif text-center leading-snug hyphens-auto overflow-hidden line-clamp-6">
+                    <p className="text-[#f5f0dc] text-[1.05rem] sm:text-[1.2rem] md:text-[1.35rem] font-serif text-center leading-snug hyphens-auto overflow-hidden line-clamp-6">
                       {currentQuestion}
                     </p>
                   ) : (
